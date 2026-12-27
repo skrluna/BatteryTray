@@ -1,0 +1,9 @@
+*.exe
+*.pdb
+*.log
+*.tmp
+devices.txt
+debug/
+.dsh-progress/
+*.jsonl
+.vs/
